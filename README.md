@@ -42,8 +42,7 @@ Done in 0:00:05.627180. 4 open port(s). Saved to scan_results.csv
 ```
 
 The scan found 4 open TCP ports in about 5.6 seconds. Ports 135 and 445 are standard
-Windows services. Ports 902 and 912 had no name in the service list, so they show as
-"unknown"; they may belong to VMware services, but I have not verified this.
+Windows services. Ports 902 and 912 had no name in the service list, so they show as "unknown". I checked with netstat and tasklist: both ports are used by vmware-authd.exe, the VMware Authorization Service installed on my computer..
 
 ### Log summariser
 Run on the included `sample_auth.log` (made-up test data):
